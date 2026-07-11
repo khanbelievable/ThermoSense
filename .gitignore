@@ -1,0 +1,15 @@
+# Python
+ml_service/venv/
+__pycache__/
+*.pyc
+
+# Editor / OS
+.vscode/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Local env / secrets
+*.env
+.env*
